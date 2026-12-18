@@ -8,7 +8,7 @@
 //   FORM_ID              (Variable, opzionale) colonna Form_ID nello Sheet (default "pl landing_1")
 
 // ID del Pixel/dataset Meta polacco: lo stesso valore va in META_PIXEL_ID dentro public/app.js
-const META_PIXEL_ID = ''
+const META_PIXEL_ID = '1920654299278657'
 const META_API_VERSION = 'v24.0'
 
 const json = (body, status = 200) =>

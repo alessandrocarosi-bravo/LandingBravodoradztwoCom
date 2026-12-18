@@ -5,7 +5,7 @@ Nessuna build: ogni push su `main` fa ripartire il deploy automatico su Cloudfla
 
 ## Flusso
 Link annuncio (`?utm_source=...&utm_campaign=...`) → landing → form 4 passi → Worker `/api/lead`
-→ Google Apps Script → Sheet, tab `LeadPolonia`. Con il consenso cookie: Microsoft Clarity + Pixel Meta
+→ Google Apps Script → Sheet "API Polonia", tab `LeadPoloniaLanding`. Con il consenso cookie: Microsoft Clarity + Pixel Meta
 (evento `Lead` dal browser e dal server con lo stesso event_id).
 
 ## Dove si configura
@@ -18,9 +18,10 @@ Link annuncio (`?utm_source=...&utm_campaign=...`) → landing → form 4 passi 
 | Secret Cloudflare | `LEAD_WEBHOOK_URL`, `LEAD_WEBHOOK_TOKEN`, `META_CAPI_TOKEN` |
 | Variabili opzionali | `META_TEST_EVENT_CODE` (solo durante il test), `FORM_ID` (default `pl landing_1`) |
 
-## Colonne Sheet (tab LeadPolonia)
-Data · Form_ID · Form_name · Imie · Nazwisko · Email · Telefon · Zadluzenie · Wierzyciele · Opoznienia ·
-Zgoda_kontakt · Zgoda_marketing · UTM_source · UTM_campaign
+## Colonne Sheet (tab LeadPoloniaLanding, in italiano)
+Data · Form_ID · Form_name · Nome · Cognome · Email · Telefono · Debito · Numero_creditori · Ritardi_pagamento ·
+Consenso_contatto · Consenso_marketing · UTM_source · UTM_campaign
+(le risposte del form arrivano in polacco e Code.gs le traduce in italiano)
 
 ## Sviluppo locale
 VS Code → Live Server (root già impostata su `/public`). Sulla porta 5500 l'invio del form è simulato

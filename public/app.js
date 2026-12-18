@@ -2,9 +2,9 @@
 (() => {
   const API_URL = '/api/lead'
   // Microsoft Clarity: Project ID nuovo progetto Clarity (Settings → Overview). Vuoto = disattivato.
-  const CLARITY_ID = ''
+  const CLARITY_ID = 'zv0qzyddrw'
   // Meta Pixel (dataset) ID polacco. Vuoto = disattivato. Lo stesso valore va in src/worker.js.
-  const META_PIXEL_ID = ''
+  const META_PIXEL_ID = '1920654299278657'
   const PRIVACY_URL = 'https://bravofinance.it/politica-di-privacy/'
   const CONSENT_KEY = 'bravo_cookie_consent' // salvato in localStorage (tecnico, consentito)
   const CONSENT_DAYS = 180
