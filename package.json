@@ -1,0 +1,14 @@
+{
+  "name": "landing-bravo-doradztwo-com",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "echo \"Sito statico: nessuna build necessaria\"",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
