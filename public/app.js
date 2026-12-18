@@ -8,7 +8,7 @@
   const PRIVACY_URL = 'https://bravofinance.it/politica-di-privacy/'
   const CONSENT_KEY = 'bravo_cookie_consent' // salvato in localStorage (tecnico, consentito)
   const CONSENT_DAYS = 180
-  // Con Live Server di VS Code (porta 5500) non c'è il Worker: l'invio viene simulato.
+  // Con Live Server di VS Code (porta 5500) non c'è il Worker: l'invio viene simulato. Dai
   const IS_LIVE_SERVER = location.port === '5500'
 
   const $ = (id) => document.getElementById(id)
