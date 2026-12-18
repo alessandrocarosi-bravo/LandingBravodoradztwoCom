@@ -5,7 +5,7 @@
   const CLARITY_ID = 'zv0qzyddrw'
   // Meta Pixel (dataset) ID polacco. Vuoto = disattivato. Lo stesso valore va in src/worker.js.
   const META_PIXEL_ID = '1920654299278657'
-  const PRIVACY_URL = 'https://bravofinance.it/politica-di-privacy/'
+  const PRIVACY_URL = '/privacy'
   const CONSENT_KEY = 'bravo_cookie_consent' // salvato in localStorage (tecnico, consentito)
   const CONSENT_DAYS = 180
   // Con Live Server di VS Code (porta 5500) non c'è il Worker: l'invio viene simulato. Dai
